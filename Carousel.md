@@ -30,4 +30,63 @@ dit is het essentiele van de html als niks het doet zie je in ieder geval de con
 		</section>
 ```
 
-### stap 2 
+### stap 2 Styling
+bij de 2e stap komt css kijken waardoor het er mooi uitziet.
+
+``` CSS
+html{
+				scroll-behavior: smooth;
+			}
+			section{
+				display: flex;
+				overflow-x: auto;
+				font-weight: bold;
+				font-style: italic;
+				font-size: 1.5em;
+				scroll-snap-type: x mandatory;
+				overscroll-behavior-x: contain;
+
+
+				
+			}
+			article{
+				scroll-snap-align: center;
+				text-align: center;
+				background: var(--purple);
+				padding-block: 3em 0 0;
+				margin: 2em ;
+				width: 60vw;
+				height: 50vh;
+				flex-shrink: 0;
+			}
+
+			article:nth-child(2n){
+				background: var(--yellow);
+			}
+
+			article:nth-child(3n + 1){
+				background: var(--green);
+			}
+```
+
+### Stap 3 extra functies
+Deze codes zijn voor browser die nieuwer zijn en nieuwe dingen ondersteunen.
+CSS
+``` CSS
+			article:nth-child(2n){
+				background: var(--yellow);
+			}
+
+			article:nth-child(3n + 1){
+				background: var(--green);
+			}
+```
+HTML
+``` HTML
+<a class="navbar" href="#one">1</a>
+		<a class="navbar" href="#two">2</a>
+		<a class="navbar" href="#three">3</a>
+		<a class="navbar" href="#four">4</a>
+		<a class="navbar" href="#five">5</a>
+		<a class="navbar" href="#six">6</a>
+```
