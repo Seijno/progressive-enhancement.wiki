@@ -5,7 +5,8 @@
 
 ### Stap 1 basis html
 
-dit is het essentiele van de html als niks het doet zie je in ieder geval de content.
+dit is het essentiële van de html als niks het doet zie je in ieder geval de content.
+In dit geval is het het belangrijkste voor elke gebruiker om de quotes te zien met of zonder styling, daarom maakt dit het essentieelste.
 ``` HTML
 <h1>Carrousel</h1>
 		<section>
@@ -32,6 +33,7 @@ dit is het essentiele van de html als niks het doet zie je in ieder geval de con
 
 ### stap 2 Styling
 bij de 2e stap komt css kijken waardoor het er mooi uitziet.
+Hierdoor kan het al lastiger worden voor oudere devices om helemaal mee te gaan en zouden ze eventueel de styling overslaan.
 
 ``` CSS
 html{
@@ -70,7 +72,7 @@ html{
 ```
 
 ### Stap 3 extra functies
-Deze codes zijn voor browser die nieuwer zijn en nieuwe dingen ondersteunen.
+Deze codes zijn voor browser die nieuwer zijn en nieuwe dingen ondersteunen. In dit geval zijn het styling geven aan children. Veel oudere devices ondersteunen dit niet. Ook Was linken in dezelfde files niet heel oud.
 CSS
 ``` CSS
 			article:nth-child(2n){
