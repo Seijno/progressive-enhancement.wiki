@@ -5,7 +5,7 @@ Voor de 2e opdracht koos ik voor een rating mechanisme.
 
 Alleen het essentieelste staat hierin.
 ``` HTML
-<form method="post">
+                       <form method="post">
 
 			<div class="rate">
 				<input type="radio" id="star5" name="rate" value="5" />
