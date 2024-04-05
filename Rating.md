@@ -1,7 +1,7 @@
 # Rating
 Voor de 2e opdracht koos ik voor een rating mechanisme.
 
-## Stap 1: basis html
+## PE Stap 1: basis html
 
 Alleen het essentieelste staat hierin. In dit geval is het een simpele form met daarin 5 inputs voor de rating, zonder styling blijft dit een enkelvoudige en een werkzaam formulier.
 ``` HTML
@@ -23,7 +23,7 @@ Alleen het essentieelste staat hierin. In dit geval is het een simpele form met 
 
 		</form>
 ```
-## stap 2: styling
+## PE Stap 2: styling
 Voor de rating heb ik veel css nodig gehad enkel doe ik hier de eenvoudige css code. Hier valt niet heeeel veel over te vertellen.
 ```CSS
                 *{
@@ -37,7 +37,7 @@ Voor de rating heb ik veel css nodig gehad enkel doe ik hier de eenvoudige css c
 	        }
 ```
 
-## stap 3: complexere code.
+## PE Stap 3: complexere code.
 Dit is alleen bedoelt voor sommige (nieuwere) apparaten. Hier zie je veel verschillende tekens voorbij komen zoals '> , ~ , :hover , :checked en :not' Dit zijn functies die niet alle devices ondersteunen daarentegen wordt het wel ondersteund in veel browsers. Verder vertel ik in de code dat met bepaalde condities het een styling moet toepassen. 
 ```CSS
 .rate:not(:checked) > input {
