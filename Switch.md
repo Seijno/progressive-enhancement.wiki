@@ -1,7 +1,7 @@
 # Switch
 Voor de laatste opdracht deed ik een switch knop maken.
 
-## Stap 1: basis html
+## PE Stap 1: basis html
 hier komt alleen het essentieelste van de html. Opvallend is dat het geen form nodig heeft om te maken, wel als je het een functie wilt maken, dan heeft het values nodig en dat is te doen met een form.
 ```HTML
 		<label class="switch">
@@ -9,8 +9,8 @@ hier komt alleen het essentieelste van de html. Opvallend is dat het geen form n
 			<span class="slider round"></span>
 		  </label>
 ``` 
-## Stap 2: styling
-Hier is de eenvoudige styling. Veel hiervan is styling wat werkt op de meeste browsers/devices.
+## PE Stap 2: styling
+Hier is de eenvoudige styling. Veel hiervan is styling wat werkt op de meeste browsers/devices. Verder heeft het geen functies dus zal er verder niet veel veranderen mocht iets toch niet ondersteund worden.
 ```CSS
 .switch {
 			position: relative;
@@ -46,7 +46,7 @@ Hier is de eenvoudige styling. Veel hiervan is styling wat werkt op de meeste br
 			}
 ```
 
-## Stap 3: complexere code
+## PE Stap 3: complexere code
 Deze code zorgt voornamelijk voor het switchen van de knop en het smooth te maken, op oude apparaten switched het wel maar niet met de mooie animatie. Dit komt omdat de transform/webkit niet ondersteunend is op oude devices en zelfs op sommige browsers.
 
 ```CSS
